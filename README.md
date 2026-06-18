@@ -1,6 +1,6 @@
-<h1 align="center">Hey, I'm Saksham Kumar <img src="https://raw.githubusercontent.com/ABSphreak/readme-emojis/master/emojis/Hi.gif" width="30"></h1>
+<h1 align="center">Hey, I'm Jaideep Attri <img src="https://raw.githubusercontent.com/ABSphreak/readme-emojis/master/emojis/Hi.gif" width="30"></h1>
 
-<h3 align="center">AI/ML Engineer | Building intelligent systems that solve real-world problems</h3>
+<h3 align="center">Data Scientist | ML Enthusiast</h3>
 
 <p align="center">
   <a href="https://github.com/savagesavitar">
@@ -159,10 +159,10 @@ ML-driven flood-relief resource demand forecasting for **12 coastal Odisha distr
   <a href="https://github.com/savagesavitar">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
   </a>
-  <a href="https://linkedin.com/in/savagesavitar">
+  <a href="https://www.linkedin.com/in/jaideepattri/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
-  <a href="mailto:saksham@example.com">
+  <a href="mailto:jaideepattri11@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
   </a>
 </p>
